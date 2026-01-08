@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC1</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .container {
+            max-width: 1500px;
+            /* margin: 1rem 2rem; */
+            padding: 1rem 2rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+        }
+
+        h2 {
+            font-family: Comic Sans MS;
+        }
+    </style>
+</head>
+
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <h1 class="text-center mt-2">Turtle Basics and Raising Exceptions</h1>
+    <div class="container mt3">
+        <p>
+            In Python, some modules help us to generate random numbers, some help us to add delays, and some let us
+            build games. <br><br>
+            But the module we will see today is different — it’s visual, interactive, and creative. <br><br>
+            Meet the <b>‘turtle’</b> module. <br><br>
+        </p>
+        <h3 style="color: red; text-align: center;"><u>turtle MODULE</u></h3>
+        <p>
+            The <b>turtle</b> module is a built-in Python module that lets us create graphics by controlling
+            a virtual “turtle” on the screen. This virtual “turtle” acts like a pen that we can move around to draw
+            shapes, patterns, and designs just by giving simple commands! <br><br>
+            You must be curious about what we will create using the turtle module, right? <br><br>
+            Today, we’ll build a polygon maker that asks you how many sides you want, like 3 for a triangle or 5 for a
+            pentagon, and uses the turtle module to draw that polygon on the screen. <br><br>
+            But before we start building our project, let's get comfortable with the basic commands of the
+            <b>‘turtle’</b>
+            module. <br><br>
+        </p>
+        <h3 style="color: red; text-align: center;"><u>BASIC COMMANDS OF turtle</u></h3>
+
+        <p>
+            First, we'll create a folder to store all the files we’ll be working on in today’s class. <br><br>
+            Let’s name the folder as <b>Turtle_Basics</b> and open it in Visual Studio Code.<br>
+            <br> <img width="25%" src="./images/Image_1.png" alt=""> <br> <br>
+            Next, we will create turtle_basics.py. <br>
+            <br> <img width="25%" src="./images/Image_2.png" alt=""> <br> <br>
+
+            <b style="color: blueviolet;">Importing turtle module</b> <br>
+
+            We will import the <b>turtle</b> module to access its functions. This gives us all the commands
+            needed to control the turtle. <br>
+             <img width="30%" src="./images/Image_3.png" alt=""> <br> <br>
+
+            <b style="color: blueviolet;">Creating a Screen</b> <br>
+
+            Next, we will create a window where we’ll see the drawing using <b>turtle.Screen()</b> and store it in the
+            variable <b>screen</b>. <br>
+
+             <img width="30%" src="./images/Image_4.png" alt=""> <br> <br>
+
+            <b style="color: blueviolet;">Adding title to the screen</b> <br>
+            We can give a title to the window using <b>screen.turtle()</b><br>
+            Let’s give it a title, “Turtle Basics” <br>
+
+
+             <img width="30%" src="./images/Image_5.png" alt=""> <br><br>
+
+            <b style="color: blueviolet;">Creating a pen</b><br>
+            Now, we will create the turtle — the pen that will draw on the screen — by calling
+            <b>turtle.Turtle()</b>. We save it in the variable <b>pen</b> to send commands like moving and
+            turning. <br>
+             <img width="30%" src="./images/Image_6.png" alt=""> <br><br>
+
+            When you create a new turtle using pen = turtle.Turtle(), it starts at the center of the
+            screen (coordinates 0, 0) and faces right by default, which is considered 0 degrees. <br><br>
+            <b style="color: blueviolet;">Moving turtle</b> <br>
+            We can tell the turtle to move forward by 100 steps using <b>pen.forward(100)</b> <br>
+            By doing this, the pen moves to the right side of the screen by 100 steps. <br>
+             <img width="30%" src="./images/Image_7.png" alt=""> <br><br>
+            Let’s run the code and check the output.
+            <br> <img width="80%" src="./images/Image_8.gif" alt=""> <br><br>
+
+            Did you notice what just happened? <br>
+            The window opened and then immediately closed because the Python program finished running. <br><br>
+            <b style="color: blueviolet;">Keeping the screen open</b> <br>
+            To fix this, you need to keep the window open until you close it manually. <br>
+            We will use <b>screen.mainloop()</b> to keep the window open. <br>
+             <img width="30%" src="./images/Image_9.png" alt=""> <br><br>
+            Let’s check the output.
+
+            <br> <img width="70%" src="./images/Image_10.gif" alt=""> <br><br>
+            Imagine you’re standing facing straight ahead. If you turn your body to the right, you rotate clockwise —
+            your face moves toward your right side. If you turn to the left, you
+            rotate counterclockwise — your face moves toward your left side. <br><br>
+
+            The turtle acts in the same way. It moves forward in the direction it’s facing. When we tell it to turn
+            <b>‘right,’</b> it turns <b>clockwise</b> by the angle we specify. When we tell it to turn <b>‘left,’</b> it
+            turns <b>counterclockwise</b>. <br><br>
+            <b style="color: blueviolet;">Turning right</b> <br>
+            Let’s try turning the turtle right by 90 degrees using <b>pen.right(90)</b>. This tells the pen to
+            turn clockwise 90 degrees. In our case this will make the pen face down.
+            <br> <img width="30%" src="./images/Image_11.png" alt=""> <br><br>
+            Now, if we tell the turtle to move forward by 100 steps again, it will move downward. <br>
+             <img width="30%" src="./images/Image_12.png" alt=""> <br><br>
+            Let’s check the output.
+            <br> <img width="70%" src="./images/Image_13.gif" alt=""> <br><br>
+            <b style="color: blueviolet;"> Turning Left</b><br>
+            Similarly, if we want the turtle to turn left, we will use <b>pen.left(90)</b>. This will turn the
+            turtle from facing right to facing up. <br>
+             <img width="30%" src="./images/Image_14.png" alt=""> <br><br>
+            Let’s again make the turtle move forward by 100 steps. <br>
+             <img width="30%" src="./images/Image_15.png" alt=""> <br><br>
+            Let’s check the output. <br>
+             <img width="70%" src="./images/Image_16.gif" alt=""> <br><br>
+            <b style="color: blueviolet;">Changing Pen Color</b><br>
+            You can even change the pen color. We will use pen.color(“green”) to give green color to the pen. <br>
+             <img width="30%" src="./images/Image_17.png" alt=""> <br><br>
+            Let’s check the output.
+            <br> <img width="70%" src="./images/Image_18.gif" alt=""> <br><br>
+            Now that we know how to control the turtle, move it forward, turn it left or right, and
+            change its color, we are ready to build the drawing app we talked about earlier. <br><br>
+            In this app, you will enter the number of sides you want for your polygon, and the turtle will draw it for
+            you. <br><br>
+            <!-- ////////////////// -->
+        </p>
+
+        <h3 style="color: red; text-align: center;"><u>POLYGON MAKER</u></h3>
+
+        <p>
+            Let’s create a new file and name it polygon_maker.py <br>
+            <br> <img width="27%" src="./images/Image_19.png" alt=""> <br><br>
+            Now we’ll:
+        <ul style="font-size: 1.4rem;">
+            <li> Import turtle module</li>
+            <li> Create screen</li>
+            <li> Give title</li>
+            <li> Set pen color to green</li>
+        </ul>
+        <img width="30%" src="./images/Image_20.png" alt=""> <br><br>
+        <p>
+            We will ask the user how many sides they want the polygon to have, convert the choice to integer and store
+            it in
+            variable <b>sides</b>.
+        </p>
+        <img width="45%" src="./images/Image_21.png" alt=""> <br><br>
+        <p>
+            We want the turtle to draw a shape that closes perfectly. But the turtle doesn’t understand shapes — it only
+            knows how far to move and how much to turn. <br><br>
+            So, we will divide 360 by the number of sides to figure out how much it should turn after each side.
+            <br><br>
+            This makes sure that when all sides are drawn, the turtle ends up exactly where it started, completing the
+            polygon.
+        </p>
+     <img width="45%" src="./images/Image_22.png" alt=""> <br><br>
+        <p>
+            A polygon is made of repeated sides — all the turtle needs to do is move forward and turn the same way
+            multiple
+            times. <br><br>
+            Instead of writing the same two lines again and again, we will use a loop to repeat them. <br><br>
+            This loop would run once for each side of the shape, making the turtle draw the full polygon step by step.
+            
+        </p>
+        <img width="45%" src="./images/Image_23.png" alt=""> <br><br>
+
+        <p>
+            Finally, we will use screen.mainloop() to keep the window open so we can see our drawing. <br>
+        </p>
+        <img width="45%" src="./images/Image_24.png" alt=""> <br><br>
+        <p>Let’s run our program and give 5 as input. </p>
+        <img width="80%" src="./images/Image_25.gif" alt=""> <br><br>
+        <p>
+            Now rerun it, and type in ‘s’ instead.
+        </p>
+        <img width="70%" src="./images/Image_26.gif" alt=""> <br><br>
+        <p>
+            That’s Python throwing a ValueError. It’s trying to convert your input to an integer and
+            failing. <br><br>
+            We don’t want our program to crash because someone types the wrong thing, right? <br><br>
+            So what do we do? <br><br>
+            We handle it. We use a try-except block to catch that error and respond nicely instead
+            of crashing. <br><br>
+            We will:
+        </p>
+        <ul style="font-size: 1.4rem;">
+            <li> Add the risky code — taking input and calculating angle inside the try block.</li>
+            <li> Create except block to except the exception and store it in e. Inside the except block, we will print
+                “Something went wrong” and the error details.</li>
+            <li> Add the loop inside the else block so that it gets executed when no exceptions happen.</li>
+            <li> Keep screen.mainloop() outside all blocks.</li>
+        </ul>
+        <img width="45%" src="./images/Image_27.png" alt=""> <br><br>
+        <p>
+            Okay, now entering a number 5 works, if we enter ‘s’ it gets handled, let’s try giving a negative number as
+            input. 
+        </p>
+         <img width="75%" src="./images/Image_28.gif" alt=""> <br><br>
+        <p>
+            No error, right? But can a polygon have negative sides? <br><br>
+            It makes no sense to have negative sides in a polygon, but Python happily calculates the angle and moves on.
+            <br><br>
+            Python doesn’t know this input is logically wrong, it is valid code-wise. <br><br>
+            We are looking to enforce a rule in our app, if someone gives a negative number, we don’t just want to show
+            a
+            message, we want to stop the program right there. <br><br>
+            That’s where <b>‘raise’</b> comes in. <br><br>
+            In Python, the raise statement is used to intentionally trigger an exception. <br><br>
+            We use it when we want to stop the program because something isn’t right, even if Python wouldn’t crash on
+            its
+            own. <br><br>
+            <b>Syntax:</b> 
+        </p>
+        <img width="30%" src="./images/Image_29.png" alt=""> <br><br>
+        <ul style="font-size: 1.4rem;">
+            <li> <b>raise</b> is a keyword that tells Python to stop the program because something is wrong.</li>
+            <li> <b>ExceptionType</b> can be any built-in or custom exception class like ValueError, TypeError, IndexError,
+                etc.</li>
+            <li> The <b>message</b> should clearly explain what went wrong and why.</li>
+        </ul>
+        <p>
+            Use raise when you want to define your own rules, and make sure the program doesn’t continue if those rules
+            are
+            broken. <br><br>
+            It’s not for handling mistakes — it’s for enforcing logic. <br><br>
+            Let’s apply raise ValueError(‘Number of sides cannot be negative.’) in our code.
+        </p>
+     <img width="45%" src="./images/Image_30.png" alt=""> <br><br>
+        <p><b> Let’s check the output.</b></p>
+        <img width="75%" src="./images/Image_31.gif" alt=""> <br><br>
+        <p>
+            Now that we’ve seen the raise statement in action, let’s pause and ask — why not just
+            print a message instead? <br><br>
+            Sure, this prints a message. But here’s the problem — the program keeps running. The
+            loop executes, the turtle starts drawing, and the user is confused. <br><br>
+            That’s not what we want. <br><br>
+            The moment a user gives an input that breaks the logic of the app, the program should
+            stop right there. And not just stop — it should explain what went wrong clearly and
+            professionally. <br><br>
+            That’s exactly what ‘raise’ does. It:
+        </p>
+        <ul style="font-size: 1.2rem;">
+            <li> Stops the program immediately.</li>
+            <li> Gives a proper error message.</li>
+            <li> Can be handled cleanly in a try-except block.</li>
+            <li> Makes your code look professional, intentional, and easy to debug.</li>
+        </ul>
+        <p>
+            Now its time for you to create this at your end.
+        </p>
+
+        </p>
+
+
+    </div>
+
+    <!-- Modals -->
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
